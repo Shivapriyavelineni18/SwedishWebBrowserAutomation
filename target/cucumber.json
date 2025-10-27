@@ -1,0 +1,195 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2021-07-14T20:42:34.991Z",
+        "line": 28,
+        "name": "Verify if User is able to access \"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\" data",
+        "description": "",
+        "id": "check-care-in-numbers-flows;verify-if-user-is-able-to-access-\"nationella-kvalitetsregistret-för-systembehandling-av-psoriasis--psoreg\"-data;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 6140293700,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User is on  vardenisiffror home  page in \"chrome\" browser",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"chrome\"",
+                  "offset": 41
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.userIsOnVardenisiffrorHomePageInBrowser(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.NullPointerException\r\n\tat org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)\r\n\tat org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)\r\n\tat com.sun.proxy.$Proxy18.click(Unknown Source)\r\n\tat pages.HomePage.clickOkButton(HomePage.java:64)\r\n\tat stepDefinitions.RegisterStepDefs.userClicksOnMenyButton(RegisterStepDefs.java:33)\r\n\tat ✽.User clicks on Meny Button(file:///C:/Users/dchintap/IdeaProjects/Cepheid/src/test/resources/features/CareInNumbers.feature:16)\r\n",
+              "duration": 47871600,
+              "status": "failed"
+            },
+            "line": 16,
+            "name": "User clicks on Meny Button",
+            "match": {
+              "location": "stepDefinitions.RegisterStepDefs.userClicksOnMenyButton()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1010300,
+              "status": "skipped"
+            },
+            "line": 17,
+            "name": "User Clicks on Register option from the Indikatorer",
+            "match": {
+              "location": "stepDefinitions.RegisterStepDefs.userClicksOnRegisterOptionFromTheIndikatorer()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 997300,
+              "status": "skipped"
+            },
+            "line": 18,
+            "name": "User lands on Register och källsystem page",
+            "match": {
+              "location": "stepDefinitions.RegisterStepDefs.userLandsOnRegisterOchKällsystemPage()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 997700,
+              "status": "skipped"
+            },
+            "line": 19,
+            "name": "User Enters \"psoriasis\" in the Search bar",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"psoriasis\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.userEntersInTheSearchBar(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 20,
+            "name": "Verify if the value \"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\" is displayed",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\"",
+                  "offset": 20
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.verifyIfTheValueIsDisplayed(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 21,
+            "name": "User clicks on  option \"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\"",
+                  "offset": 23
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.userClicksOnOption(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 997200,
+              "status": "skipped"
+            },
+            "line": 22,
+            "name": "User lands on \"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\" page",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Nationella kvalitetsregistret för systembehandling av psoriasis, PsoReg\"",
+                  "offset": 14
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.userLandsOnPage(java.lang.String)"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 79786000,
+              "status": "skipped"
+            },
+            "line": 23,
+            "name": "User selects the Kön as \"Kvinnor\"  and Period as \"År\" and clicks on \"Exportera excel\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Kvinnor\"",
+                  "offset": 24
+                },
+                {
+                  "val": "\"År\"",
+                  "offset": 49
+                },
+                {
+                  "val": "\"Exportera excel\"",
+                  "offset": 68
+                }
+              ],
+              "location": "stepDefinitions.RegisterStepDefs.userSelectsTheKönAsAndPeriodAsAndClicksOn(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 996600,
+              "status": "skipped"
+            },
+            "line": 24,
+            "name": "Verify if the excel sheet gets downloaded",
+            "match": {
+              "location": "stepDefinitions.RegisterStepDefs.verifyIfTheExcelSheetGetsDownloaded()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Functional"
+          },
+          {
+            "name": "@RegisterFlow"
+          }
+        ]
+      }
+    ],
+    "name": "Check Care In Numbers Flows",
+    "description": "  Narrative:\n  In order to check the Care in Number Flows\n  As a user\n  I logs-in to the care in numbers page and validate below scenarios",
+    "id": "check-care-in-numbers-flows",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/features/CareInNumbers.feature",
+    "tags": []
+  }
+]
